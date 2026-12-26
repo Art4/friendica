@@ -23,7 +23,7 @@ final class JotNetworksEvent extends AbstractEvent implements \Friendica\Contrac
 	/**
 	 * @internal
 	 *
-	 * @param array<int, array> $jotnets_fields
+	 * @param array<int, array{type: string, field?: array<mixed>}> $jotnets_fields
 	 */
 	public function __construct(
 		private array $jotnets_fields,

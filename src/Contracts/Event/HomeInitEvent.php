@@ -15,5 +15,4 @@ namespace Friendica\Contracts\Event;
 interface HomeInitEvent
 {
 	public const NAME = 'friendica.home_init';
-
 }

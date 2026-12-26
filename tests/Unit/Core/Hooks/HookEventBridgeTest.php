@@ -3248,7 +3248,7 @@ class HookEventBridgeTest extends TestCase
 			'BbcodeToMarkdownEnd' => [fn (): BbcodeToMarkdownEndEvent => new BbcodeToMarkdownEndEvent('original'), 'onBbcodeToMarkdownEndEvent', 'getBbcode2markdown'],
 			'NetworkToName'       => [fn (): NetworkToNameEvent => new NetworkToNameEvent(['a' => 'b']), 'onNetworkToNameEvent', 'getNetworks'],
 			'PageInfo'            => [fn (): PageInfoEvent => new PageInfoEvent(['a' => 1]), 'onPageInfoEvent', 'getDataArray'],
-			'JotNetworks'         => [fn (): JotNetworksEvent => new JotNetworksEvent([['a' => 1]]), 'onJotNetworksEvent', 'getJotnetsFields'],
+			'JotNetworks'         => [fn (): JotNetworksEvent => new JotNetworksEvent([['type' => 'checkbox']]), 'onJotNetworksEvent', 'getJotnetsFields'],
 		];
 
 		$data = [];

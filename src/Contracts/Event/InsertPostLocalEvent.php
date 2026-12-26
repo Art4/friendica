@@ -11,6 +11,8 @@ namespace Friendica\Contracts\Event;
 
 /**
  * @internal Proof of concept, no BC promise yet
+ *
+ * The post is handed over as the array of its fields, a value object is still missing
  */
 interface InsertPostLocalEvent
 {
